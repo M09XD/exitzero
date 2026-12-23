@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "exitzero",
+  "version": "1.1.0",
+  "description": "Portable exitzero trigger skill plus six verification-first engineering, minimal-change, test-gate, harness, evidence, and security skills for any LLM or agent harness.",
+  "license": "MIT",
+  "homepage": "https://github.com/M09XD/exitzero",
+  "repository": "https://github.com/M09XD/exitzero",
+  "skills": "./skills"
+}

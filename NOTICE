@@ -1,0 +1,10 @@
+exitzero
+Copyright (c) 2026 MahiM09
+
+This repository contains original, clean-room Markdown skills, manifests, and
+Python verification tooling licensed under the MIT License (see LICENSE).
+
+No third-party source code or verbatim SKILL.md files are vendored in this
+repository. Conceptual lineage, open specifications, talks, and upstream open-
+source projects credited for inspiration and compliance are documented in full
+in THIRD_PARTY_NOTICES.md and CREDITS.md.
