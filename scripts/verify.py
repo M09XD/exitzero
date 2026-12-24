@@ -30,6 +30,7 @@ ALLOWED_FRONTMATTER_FIELDS = {
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 BACKTICK_PATH_PATTERN = re.compile(r"`((?:references|scripts|assets)/[A-Za-z0-9._/-]+)`")
 MARKDOWN_LINK_PATTERN = re.compile(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
+HTML_ATTR_PATH_PATTERN = re.compile(r"""\b(?:src|srcset|href)=["']([^"']+)["']""")
 
 REQUIRED_ROOT_FILES = (
     "LICENSE",
@@ -350,9 +351,27 @@ def verify_required_files(root: Path) -> list[str]:
     ]
 
 
+def verify_readme_links(root: Path) -> list[str]:
+    readme = root / "README.md"
+    if not readme.is_file():
+        return []
+    text = readme.read_text(encoding="utf-8")
+    candidates = set(MARKDOWN_LINK_PATTERN.findall(text)) | set(HTML_ATTR_PATH_PATTERN.findall(text))
+    errors: list[str] = []
+    for raw in sorted(candidates):
+        target = raw.split("#", 1)[0].split("?", 1)[0].strip()
+        if not target or target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        err = check_within_root(root, target, "README.md")
+        if err:
+            errors.append(err)
+    return errors
+
+
 def verify_repo(root: Path, max_desc: int = 200, release_mode: bool = False) -> tuple[int, list[str]]:
     errors: list[str] = []
     errors.extend(verify_required_files(root))
+    errors.extend(verify_readme_links(root))
     skill_count, skill_errors = verify_skills(root, max_desc=max_desc)
     errors.extend(skill_errors)
     errors.extend(verify_manifests(root))

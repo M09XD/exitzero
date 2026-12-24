@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="Inverse Trust Pyramid layers 1 through 7">
+  <rect x="16" y="12" width="1088" height="316" rx="12" fill="#FFFFFF" stroke="#D1D9E0" stroke-width="1.2" />
+
+  <text x="56" y="38" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="0.9">INVERSE TRUST PYRAMID · ENFORCE AT THE LOWEST DETERMINISTIC LAYER</text>
+  <text x="1084" y="38" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11">Repeated 3x? Promote down</text>
+
+  <line x1="36" y1="68" x2="36" y2="302" stroke="#D1D9E0" stroke-width="2" />
+  <circle cx="36" cy="70" r="4" fill="#1A7F37">
+    <animate attributeName="cy" values="70;300" dur="4.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.15;0.85;1" dur="4.6s" repeatCount="indefinite" />
+  </circle>
+
+  <rect x="56" y="56" width="220" height="30" rx="6" fill="#FFF8C5" stroke="#BF8700" stroke-opacity="1" stroke-width="1" />
+  <text x="70" y="76" fill="#7D4E00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">7. Prose and prompts</text>
+  <text x="624" y="76" fill="#9A6700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Probabilistic · SKILL.md, AGENTS.md (keep thin)</text>
+
+  <rect x="56" y="94" width="290" height="30" rx="6" fill="#F1FBF3" stroke="#1A7F37" stroke-opacity="0.4" stroke-width="1" />
+  <text x="70" y="114" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">6. Feedback loop</text>
+  <text x="624" y="114" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · python3 scripts/verify.py, CI</text>
+
+  <rect x="56" y="132" width="340" height="30" rx="6" fill="#E9F9ED" stroke="#1A7F37" stroke-opacity="0.5" stroke-width="1" />
+  <text x="70" y="152" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">5. Runtime checks</text>
+  <text x="624" y="152" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · assertions, invariants, canaries</text>
+
+  <rect x="56" y="170" width="390" height="30" rx="6" fill="#E0F7E6" stroke="#1A7F37" stroke-opacity="0.6" stroke-width="1" />
+  <text x="70" y="190" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">4. Formal methods</text>
+  <text x="624" y="190" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · TLA+, Lean, Z3 for edge invariants</text>
+
+  <rect x="56" y="208" width="440" height="30" rx="6" fill="#D7F5DF" stroke="#1A7F37" stroke-opacity="0.7" stroke-width="1" />
+  <text x="70" y="228" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">3. Testing</text>
+  <text x="624" y="228" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · test_verify.py, boundary E2E</text>
+
+  <rect x="56" y="246" width="490" height="30" rx="6" fill="#CEFBDA" stroke="#1A7F37" stroke-opacity="0.82" stroke-width="1" />
+  <text x="70" y="266" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">2. Static analysis</text>
+  <text x="624" y="266" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · typechecks, AST, security scans</text>
+
+  <rect x="56" y="284" width="540" height="30" rx="6" fill="#DAFBE1" stroke="#1A7F37" stroke-opacity="1" stroke-width="1.35" />
+  <text x="70" y="304" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="700">1. Shape and APIs</text>
+  <text x="624" y="304" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">Deterministic · strict types, deleted dead code</text>
+</svg>

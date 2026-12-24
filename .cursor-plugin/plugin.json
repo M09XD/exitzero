@@ -1,0 +1,8 @@
+{
+  "name": "exitzero",
+  "version": "1.1.0",
+  "description": "Unified exitzero trigger skill and six verification-first engineering skills for Cursor and Grok Build.",
+  "license": "MIT",
+  "repository": "https://github.com/M09XD/exitzero",
+  "skills": "./skills"
+}

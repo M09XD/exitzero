@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 214" width="1120" height="214" role="img" aria-label="exitzero six-phase execution pipeline">
+  <rect x="16" y="12" width="1088" height="190" rx="12" fill="#FFFFFF" stroke="#D1D9E0" stroke-width="1.2" />
+
+  <text x="32" y="36" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="0.9">EXITZERO EXECUTION PIPELINE</text>
+  <text x="1088" y="36" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11">7.2s cycle · proportional skip</text>
+
+  <line x1="110" y1="100" x2="1010" y2="100" stroke="#D1D9E0" stroke-width="2" />
+  <circle cx="110" cy="100" r="4.5" fill="#1A7F37">
+    <animate attributeName="cx" values="110;290;470;650;830;1010;1010" keyTimes="0;0.167;0.333;0.5;0.667;0.833;1" dur="7.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.95;1;1;1;1;1;0.9" keyTimes="0;0.167;0.333;0.5;0.667;0.833;1" dur="7.2s" repeatCount="indefinite" />
+  </circle>
+
+  <g>
+    <rect x="32" y="54" width="156" height="92" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.4">
+      <animate attributeName="stroke" values="#1A7F37;#D1D9E0;#D1D9E0" keyTimes="0;0.167;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="110" y="79" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 0</text>
+    <text x="110" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="16" font-weight="700">Gate</text>
+    <text x="110" y="128" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5">skill-security-gate</text>
+  </g>
+
+  <g>
+    <rect x="212" y="54" width="156" height="92" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.4">
+      <animate attributeName="stroke" values="#D1D9E0;#1A7F37;#D1D9E0;#D1D9E0" keyTimes="0;0.167;0.333;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="290" y="79" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 1</text>
+    <text x="290" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="16" font-weight="700">Evidence</text>
+    <text x="290" y="128" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5">evidence-synthesis</text>
+  </g>
+
+  <g>
+    <rect x="392" y="54" width="156" height="92" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.4">
+      <animate attributeName="stroke" values="#D1D9E0;#1A7F37;#D1D9E0;#D1D9E0" keyTimes="0;0.333;0.5;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="470" y="79" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 2</text>
+    <text x="470" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="16" font-weight="700">Minimal Plan</text>
+    <text x="470" y="128" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5">minimal + verify-first</text>
+  </g>
+
+  <g>
+    <rect x="572" y="54" width="156" height="92" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.4">
+      <animate attributeName="stroke" values="#D1D9E0;#1A7F37;#D1D9E0;#D1D9E0" keyTimes="0;0.5;0.667;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="650" y="79" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 3</text>
+    <text x="650" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="15" font-weight="700">Harness &amp; Tests</text>
+    <text x="650" y="128" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5">harness + test-gate</text>
+  </g>
+
+  <g>
+    <rect x="752" y="54" width="156" height="92" rx="10" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.4">
+      <animate attributeName="stroke" values="#D1D9E0;#1A7F37;#D1D9E0;#D1D9E0" keyTimes="0;0.667;0.833;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="830" y="79" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 4</text>
+    <text x="830" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="16" font-weight="700">Verify Live</text>
+    <text x="830" y="128" text-anchor="middle" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5">minimal + verify-first</text>
+  </g>
+
+  <g>
+    <rect x="932" y="54" width="156" height="92" rx="10" fill="#DAFBE1" stroke="#1A7F37" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" keyTimes="0;0.833;1" calcMode="discrete" dur="7.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="1010" y="79" text-anchor="middle" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" letter-spacing="0.8">PHASE 5</text>
+    <text x="1010" y="106" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="16" font-weight="700">Proof Bundle</text>
+    <text x="1010" y="128" text-anchor="middle" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="600">EXIT 0 report</text>
+  </g>
+
+  <text x="32" y="180" fill="#59636E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Arial, sans-serif" font-size="12.5">Inapplicable checks are skipped explicitly in one line. No silent installs, no network calls, no fabricated proof.</text>
+</svg>

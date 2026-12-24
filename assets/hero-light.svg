@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" role="img" aria-label="exitzero: Say exitzero. Prove the work. Ship the smallest diff.">
+  <defs>
+    <pattern id="grid-l" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#D1D9E0" opacity="0.85" />
+    </pattern>
+    <linearGradient id="fade-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F6F8FA" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="sweep-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A7F37" stop-opacity="0" />
+      <stop offset="50%" stop-color="#1A7F37" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-l">
+      <rect x="16" y="16" width="1088" height="248" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-l)">
+    <rect x="16" y="16" width="1088" height="248" fill="#FFFFFF" />
+    <rect x="16" y="16" width="1088" height="248" fill="url(#grid-l)" />
+    <rect x="16" y="16" width="1088" height="248" fill="url(#fade-l)" />
+    <rect x="-260" y="16" width="240" height="2.5" fill="url(#sweep-l)">
+      <animate attributeName="x" from="-260" to="1140" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <rect x="16" y="16" width="1088" height="248" rx="14" fill="none" stroke="#D1D9E0" stroke-width="1.25" />
+
+  <rect x="56" y="48" width="296" height="26" rx="13" fill="#F6F8FA" stroke="#D1D9E0" />
+  <text x="204" y="65" text-anchor="middle" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" letter-spacing="0.7">AGENT SKILLS OPEN SPEC · v1.1.0</text>
+
+  <rect x="910" y="48" width="154" height="28" rx="14" fill="#DAFBE1" stroke="#1A7F37" stroke-opacity="0.45" />
+  <circle cx="930" cy="62" r="4" fill="#1A7F37">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="945" y="66" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="600">$ exit 0</text>
+
+  <text x="54" y="140" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.2">exitzero</text>
+  <text x="58" y="176" fill="#59636E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Lato, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Say exitzero. Prove the work. Ship the smallest diff.</text>
+
+  <rect x="56" y="200" width="1008" height="44" rx="8" fill="#F6F8FA" stroke="#D1D9E0" />
+  <text x="76" y="227" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="600">&gt;</text>
+  <text x="92" y="227" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">exitzero: fix the bug, run the gate, show the proof</text>
+  <rect x="497" y="214" width="8" height="17" rx="1" fill="#1A7F37">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+  <text x="1044" y="227" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">7 skills · 4 manifests · 0 deps</text>
+</svg>

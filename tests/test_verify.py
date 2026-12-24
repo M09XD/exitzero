@@ -140,6 +140,15 @@ class VerifyGateTests(unittest.TestCase):
                 ),
                 "must mention 'exitzero' trigger keyword",
             ),
+            (
+                "readme-broken-asset-path",
+                lambda r: (r / "README.md").write_text(
+                    (r / "README.md").read_text(encoding="utf-8")
+                    + '\n<img src="./assets/does-not-exist.svg" alt="missing" />\n',
+                    encoding="utf-8",
+                ),
+                "does not exist",
+            ),
         ]
 
         for label, mutate, expected_substring in cases:

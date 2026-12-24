@@ -1,0 +1,17 @@
+{
+  "name": "exitzero-marketplace",
+  "description": "Open, portable skills built around deterministic verification, minimal changes, and the unified exitzero trigger.",
+  "owner": {
+    "name": "MahiM09"
+  },
+  "plugins": [
+    {
+      "name": "exitzero",
+      "source": "./",
+      "version": "1.1.0",
+      "description": "Unified exitzero trigger skill orchestrating six clean-room verification-first skills across Claude Code, Cursor, Codex, Gemini CLI, and OpenCode.",
+      "license": "MIT",
+      "skills": "./skills"
+    }
+  ]
+}
