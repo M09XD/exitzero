@@ -20,7 +20,21 @@ jobs:
       matrix:
         python-version: ["3.11", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository (SHA-256 safe)
+        env:
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          TARGET_REF: ${{ github.ref }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            git clone --no-checkout "https://github.com/${REPO}.git" .
+            git fetch origin "$TARGET_REF"
+            git checkout --detach FETCH_HEAD
+          else
+            git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${REPO}.git" .
+          fi
+          git rev-parse --show-object-format
+          git rev-parse HEAD
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
